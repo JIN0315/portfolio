@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-jp);
+  --font-display: var(--font-m-plus-rounded-1c);
+  --font-mono: var(--font-jetbrains-mono);
+  --color-nb-bg: #fff4c2;
+  --color-nb-ink: #111111;
+  --color-nb-pink: #ff6b9a;
+  --color-nb-yellow: #ffd400;
+  --color-nb-aqua: #5ce1e6;
+  --color-nb-purple: #b69cff;
+  --color-nb-lime: #a3e635;
+  --shadow-nb: 6px 6px 0 #111111;
+  --shadow-nb-sm: 3px 3px 0 #111111;
+  --animate-marquee: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+body {
+  background-image: radial-gradient(rgb(17 17 17 / 0.15) 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+}
