@@ -28,7 +28,7 @@ export default function Home() {
                   ))}
                 </ul>
               </section>
-              <nav className="mt-16 hidden w-80 border-2 border-nb-ink bg-white shadow-nb lg:block">
+              <nav className="mt-10 hidden w-80 border-2 border-nb-ink bg-white shadow-nb lg:block">
                 <p className="border-b-2 border-nb-ink px-4 py-2 font-mono text-xs font-bold uppercase tracking-widest text-nb-ink">
                   Index
                 </p>
