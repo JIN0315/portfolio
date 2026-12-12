@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="ja"
       className={`${notoSansJP.variable} ${mPlusRounded1c.variable} ${jetBrainsMono.variable} h-full`}
     >
-      <body className="bg-nb-bg text-nb-ink antialiased [word-break:auto-phrase] text-pretty">{children}</body>
+      <body className="bg-nb-bg text-nb-ink antialiased">{children}</body>
     </html>
   );
 }
