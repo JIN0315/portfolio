@@ -1,6 +1,7 @@
 import WorkCard from "./components/WorkCard";
 import SkillMarquee from "./components/SkillMarquee";
 import { FaEnvelope, FaGithub} from "react-icons/fa6";
+import { certifications } from "./data/certifications";
 
 export default function Home() {
   return (
@@ -12,7 +13,22 @@ export default function Home() {
               <h1 className="inline-block border-2 border-nb-ink bg-nb-pink px-4 py-2 text-4xl tracking-tight text-nb-ink shadow-nb sm:text-5xl font-display">Jin Maekawa</h1>
               <h2 className="mt-6 text-lg font-display text-nb-ink sm:text-xl">大阪公立大学 工学部 情報工学科 B3</h2>
               <p className="mt-4 max-w-xs font-medium leading-relaxed">AIやWeb・アプリ開発に関心のある学生です。大学祭を支える開発チームで、Webサービスを作っています。</p>
-              <nav className="mt-16 hidden w-80 border-2 border-nb-ink bg-white shadow-nb lg:block">
+              <section className="mt-8 w-full max-w-80" aria-labelledby="cert-title">
+                <h3 id="cert-title" className="font-mono text-xs font-bold uppercase tracking-widest text-nb-ink">
+                  取得資格
+                </h3>
+                <ul className="mt-3 divide-y divide-dashed divide-nb-ink/40 border-y-2 border-nb-ink">
+                  {certifications.map((cert) => (
+                    <li key={cert.name} className="flex items-center justify-between gap-4 py-2 text-sm font-medium text-nb-ink">
+                      <span>{cert.name}</span>
+                      <time dateTime={cert.date} className="shrink-0 font-mono text-xs font-bold">
+                        {cert.date.replace("-", ".")}
+                      </time>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+              <nav className="mt-10 hidden w-80 border-2 border-nb-ink bg-white shadow-nb lg:block">
                 <p className="border-b-2 border-nb-ink px-4 py-2 font-mono text-xs font-bold uppercase tracking-widest text-nb-ink">
                   Index
                 </p>
